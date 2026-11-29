@@ -1,0 +1,91 @@
+{
+  "name": "dsh-go-usage-hud",
+  "version": "0.2.0",
+  "description": "用量与费用：dsh-Go 原生界面的状态条、面板、每轮费用脚注与复制动作。纯 JS，无安装脚本，可从注册表安装与卸载。",
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dshgo",
+    "plugin",
+    "dsh-plugin",
+    "dsh-bundle",
+    "usage",
+    "cost",
+    "deepseek"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xuduanfeng/dsh-go-usage-hud.git"
+  },
+  "homepage": "https://github.com/xuduanfeng/dsh-go-usage-hud#readme",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "用量与费用",
+      "en": "Usage & cost"
+    },
+    "icon": "coin",
+    "wants": [],
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "strip",
+          "icon": "coin",
+          "panel": "hud"
+        }
+      ],
+      "panels": [
+        {
+          "id": "hud",
+          "title": "用量与费用",
+          "icon": "coin",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ],
+      "turn.note": [
+        {
+          "id": "turn"
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "copy",
+          "label": {
+            "zh": "复制用量",
+            "en": "Copy usage"
+          },
+          "icon": "copy"
+        }
+      ]
+    }
+  }
+}
