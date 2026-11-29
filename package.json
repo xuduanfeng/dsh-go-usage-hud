@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-usage-hud",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "用量与费用：dsh-Go 原生界面的状态条、面板、每轮费用脚注与复制动作。纯 JS，无安装脚本，可从注册表安装与卸载。",
   "keywords": [
     "dsh",

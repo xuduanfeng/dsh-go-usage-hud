@@ -26,7 +26,7 @@ dsh-Go 原生界面上的「用量与费用」：输入框上方一行状态条�
 手机上（本机引擎）：
 
 ```
-plugin_manager install_bundle  dsh-go-usage-hud@0.2.0 --registry=https://registry.npmjs.org/
+plugin_manager install_bundle  dsh-go-usage-hud@latest --registry=https://registry.npmjs.org/
 ```
 
 或在 App 的「插件」界面搜索包名。要求：
