@@ -36,7 +36,7 @@
     "dsh": ">=0.2.2-rc.1"
   },
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test test/index.test.js"
   },
   "dsh": {
     "bundle": {
