@@ -82,7 +82,7 @@ test('the strip leads with this turn, then the session total, within 24 chars', 
   await new Promise((r) => setTimeout(r, 20));
   stop();
   const text = emitted.at(-1)?.text ?? '';
-  assert.match(text, /^\u672c\u8f6e\u00a5/, 'leads with this turn');
+  assert.match(text, /^(?:\u26a0 )?\u672c\u8f6e\u00a5/, 'leads with this turn (optional risk glyph)');
   assert.ok(text.includes('\u4f1a\u8bdd\u00a5'), 'then the session total');
   assert.ok([...text].length <= 24, `24-char strip budget, got ${[...text].length}: ${text}`);
 });
